@@ -18,7 +18,7 @@ RX65N Envision Kitを用いたRXマイコンの使用方法を解説します。
 1. [[USBを使用したUSBメモリ活用ファイルシステムの実現]]
 1. [[QSPI(Quad Serial peripheral Interface)を使用したファイルシステムの実現]]
 # ネットワーク
-1. [[EtherC/EDMACを使用したインターネット通信の実現]]
+1. [[EtherC/EDMACを使用した有線LANシステムの実現]]
 1. [[SDHI(SD Host Interface)を使用した無線LANシステムの実現]]
 1. [[SCI(Serial Communication Interface)を使用した無線LANシステムの実現]]
 # フラッシュメモリ
